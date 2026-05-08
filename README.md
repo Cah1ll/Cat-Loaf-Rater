@@ -1,4 +1,6 @@
-# Loaf Rater
+# Cat-Loaf-Rater
+
+A simple site for sharing cats loafing with the option to rate the cat.
 
 Instagram-style cat loaf rating app. Users sign in with Google, upload cat loaf photos for admin review, and rate approved photos from 1 to 10. No comments.
 
